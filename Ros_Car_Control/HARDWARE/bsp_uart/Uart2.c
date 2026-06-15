@@ -1,5 +1,6 @@
 #include "Uart2.h"
 #include "main.h"
+#include "usart.h"
 
 void Uart2_CheckReset(uint8_t ch)
 {

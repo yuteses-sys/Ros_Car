@@ -23,6 +23,9 @@ virtualFolder:
             - name: Core
               files:
                 - path: ../HARDWARE/Uart2.c
+                - path: ../HARDWARE/bsp_encoder.c
+                - path: ../HARDWARE/bsp_oled.c
+                - path: ../HARDWARE/bsp_servo.c
                 - path: ../Core/Src/main.c
                 - path: ../Core/Src/stm32f4xx_it.c
                 - path: ../Core/Src/stm32f4xx_hal_msp.c
@@ -202,4 +205,14 @@ targets:
         otherCmds: ""
         proType: 1
         speed: 8000
-    uploader: JLink
+      STLink:
+        address: "0x8010000"
+        bin: ""
+        elFile: None
+        optionBytes: .eide/ros_car_control.st.option.bytes.ini
+        otherCmds: ""
+        proType: SWD
+        resetMode: default
+        runAfterProgram: true
+        speed: 4000
+    uploader: STLink
